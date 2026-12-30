@@ -1,0 +1,100 @@
+{
+  "title": "Startup Checklist",
+  "audience": "Australian micro-business",
+  "niche": "Market flower stall",
+  "description": "Six steps to start your own flower stall at an Australian market.",
+  "steps": [
+    {
+      "order": 1,
+      "id": "structure",
+      "category": "structure",
+      "title": "Choose a business structure",
+      "what_to_do": "Decide who will own and run the stall, then compare the structures that fit your plans.",
+      "url": "https://business.gov.au/planning/business-structures-and-types/business-structures",
+      "link_text": "Compare business structures",
+      "source": "business_gov_au_new"
+    },
+    {
+      "order": 2,
+      "id": "registration",
+      "category": "registration",
+      "title": "Register your business",
+      "what_to_do": "Check whether you need an Australian business number (ABN) and whether to register your stall name.",
+      "url": "https://business.gov.au/registrations/work-out-your-business-registrations",
+      "link_text": "Check business registrations",
+      "source": "business_gov_au_new"
+    },
+    {
+      "order": 3,
+      "id": "tax",
+      "category": "tax",
+      "title": "Check your tax obligations",
+      "what_to_do": "Estimate your flower sales and check whether you need to register for goods and services tax (GST).",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes",
+      "link_text": "ATO guide to GST",
+      "source": "ato_business"
+    },
+    {
+      "order": 4,
+      "id": "insurance",
+      "category": "insurance",
+      "title": "Check your insurance needs",
+      "what_to_do": "Ask the market organiser what cover you need and whether to bring proof of insurance.",
+      "url": "https://business.gov.au/planning/business-structures-and-types/set-up-a-market-stall",
+      "link_text": "Market stall guide",
+      "source": "business_gov_au_new"
+    },
+    {
+      "order": 5,
+      "id": "licensing",
+      "category": "licensing",
+      "title": "Check licences and permits",
+      "what_to_do": "Check which licences or permits apply to selling cut flowers at your chosen market.",
+      "url": "https://business.gov.au/registrations/register-licences-and-permits",
+      "link_text": "Find licences and permits",
+      "source": "business_gov_au_new"
+    },
+    {
+      "order": 6,
+      "id": "banking",
+      "category": "banking",
+      "title": "Set up your banking",
+      "what_to_do": "Ask your bank which account suits your stall. Decide where to deposit takings and how to pay suppliers.",
+      "url": "https://business.gov.au/guide/starting",
+      "link_text": "Guide to starting a business",
+      "source": "business_gov_au_new"
+    }
+  ],
+  "sources": [
+    {
+      "label": "business_gov_au_new",
+      "http_code": "200",
+      "url": "https://business.gov.au/planning/new-businesses",
+      "usable": true,
+      "name": "business.gov.au"
+    },
+    {
+      "label": "asic_start",
+      "http_code": "404",
+      "url": "https://asic.gov.au/for-business/starting-a-company/",
+      "usable": false,
+      "name": "ASIC",
+      "status": "source unavailable (HTTP 404)"
+    },
+    {
+      "label": "ato_business",
+      "http_code": "200",
+      "url": "https://www.ato.gov.au/business/",
+      "usable": true,
+      "name": "Australian Taxation Office"
+    },
+    {
+      "label": "fairwork_new",
+      "http_code": "404",
+      "url": "https://www.fairwork.gov.au/starting-a-business",
+      "usable": false,
+      "name": "Fair Work Ombudsman",
+      "status": "source unavailable (HTTP 404)"
+    }
+  ]
+}

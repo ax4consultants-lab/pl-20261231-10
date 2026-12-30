@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Startup Checklist</title>
+<meta name="description" content="Six steps to start your own flower stall at an Australian market.">
+<style>
+:root { --ink:#123e32; --green:#1b634c; --muted:#465852; --line:#d7dfd6; --paper:#fafaf5; --cream:#fff7e5 }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.45 "Helvetica Neue",Arial,sans-serif }
+.wrap { width:min(1032px,89%); margin:auto }
+header { border-bottom:1px solid #e4e5d9; background:#fffef8 }
+nav,.brand,button,.actions,.toolbar,.toggle,.meter-label,.source { display:flex; align-items:center }
+nav,.toolbar,.meter-label { justify-content:space-between }
+nav { min-height:78px }
+.brand { gap:10px; font-size:25px; font-weight:800; letter-spacing:-1.15px }
+.brand svg { width:38px; height:38px }
+.actions { gap:15px }
+button { border:0; background:none; padding:11px 14px; gap:8px; cursor:pointer; color:inherit; font:600 14px/1.35 Arial,sans-serif; border-radius:10px }
+button:hover { background:#eeefe6 }
+button svg,.symbol,.external { fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; width:18px; height:18px }
+#print { background:var(--ink); color:white; padding:12px 20px }
+#print:hover { background:var(--green) }
+:focus-visible { outline:3px solid #b75b22; outline-offset:4px }
+.hero { background:var(--cream); border-bottom:1px solid #e6e5d5 }
+.intro { display:flex; align-items:center; justify-content:space-between; padding-block:22px 24px; gap:10px }
+.copy { padding-block:12px; flex:1 }
+.kicker { display:flex; align-items:center; gap:9px; font-size:12px; font-weight:bold; color:var(--green); letter-spacing:1.7px; text-transform:uppercase }
+.kicker svg { width:24px; height:22px; fill:currentColor }
+h1,h2,p,ol { margin:0 }
+h1,h2 { font-family:Georgia,"Times New Roman",serif; line-height:1.1 }
+h1 { font-size:clamp(42px,5.75vw,68px); letter-spacing:-.05em; margin:11px 0 12px }
+.lede { font-size:clamp(16px,1.6vw,19px); color:#3b5149; max-width:430px; text-wrap:pretty }
+.meter { max-width:432px; margin-top:27px }
+.meter-label { font-size:14px; font-weight:bold; margin-bottom:9px }
+.track { display:flex; gap:5px }
+.track i { flex:1; height:9px; background:#e1e4d6; border-radius:5px }
+.track .filled { background:#278159 }
+.stall { display:block; width:42%; flex:none }
+.toolbar { margin:30px 0 19px }
+h2 { font-size:32px; letter-spacing:-1.15px }
+.toggle { font-size:14px; font-weight:500; gap:10px; cursor:pointer; min-height:40px }
+input { appearance:none; cursor:pointer; margin:0; font:inherit }
+#hide { border-radius:20px; width:38px; height:22px; background:#c7d1c9; padding:3px }
+#hide::before { content:""; display:block; border-radius:50%; width:16px; height:16px; background:white; box-shadow:0 1px 3px #203c3230 }
+#hide:checked { background:var(--green) }
+#hide:checked::before { transform:translateX(16px) }
+ol { padding:0; list-style:none; display:grid; gap:14px }
+.step { position:relative; display:grid; grid-template-columns:60px 1fr 28px; gap:21px; padding:23px 27px 22px 23px; border-radius:16px; border:1px solid var(--line); box-shadow:0 2px 3px #233e2c07; background:#fff }
+.step[hidden],[hidden] { display:none }
+.symbol { width:60px; height:60px; padding:14px; border-radius:50%; stroke-width:1.65 }
+#structure .symbol { background:#d9eee2 }
+#registration .symbol { background:#ffe5d7 }
+#tax .symbol { background:#fff0bf }
+#insurance .symbol { background:#dfe9fa }
+#licensing .symbol { background:#efe4f7 }
+#banking .symbol { background:#d9eee2 }
+h3 { font-size:21px; letter-spacing:-.52px; line-height:1.3; margin:0 }
+h3 label { cursor:pointer }
+h3 label::after { content:""; position:absolute; inset:0; border-radius:16px }
+.step p { color:var(--muted); margin:5px 0 9px; text-wrap:pretty }
+a { position:relative; display:inline-flex; align-items:center; gap:5px; font-size:14px; font-weight:600; color:var(--green); text-underline-offset:3px; text-decoration-color:#739788 }
+a:hover { color:#102d22; text-decoration-thickness:2px }
+.external { width:16px; height:16px; stroke-width:2.1; flex:none }
+.tick { position:relative; align-self:center; display:grid; place-items:center; width:28px; height:28px; border-radius:8px; border:2px solid #92a69b; background:white }
+.tick:checked { background:var(--green); border-color:var(--green) }
+.tick:checked::before { content:""; width:7px; height:13px; border:solid white; border-width:0 2.5px 2.5px 0; transform:translateY(-2px) rotate(45deg) }
+.step:has(:checked) { border-color:#9dbba7; background:#f0f7ef }
+.step:has(:checked) h3 { text-decoration:line-through; text-decoration-thickness:1.5px }
+.step:hover,.step:focus-within { border-color:#87a28f }
+.step:hover .tick { border-color:var(--green) }
+#finish { padding:24px; text-align:center; background:#deefdf; border-radius:14px }
+footer.wrap { padding:40px 0 48px; color:var(--muted); font-size:14px }
+footer h2 { color:var(--ink); margin-bottom:12px; font-size:25px }
+.source { padding:10px 0; border-bottom:1px solid var(--line); flex-wrap:wrap; gap:3px 12px }
+footer p { margin-top:17px; text-wrap:pretty }
+@media screen and (max-width:900px) {
+ .wrap { width:92% }
+ .stall { width:40% }
+ .meter { max-width:90% }
+ .step { gap:16px; grid-template-columns:50px 1fr 26px; padding:20px }
+ .symbol { width:50px; height:50px; padding:11px }
+}
+@media screen and (max-width:700px) {
+ .wrap { width:90% }
+ nav { min-height:65px }
+ .brand { font-size:21px; gap:6px }
+ .brand svg { width:30px; height:30px }
+ .actions { gap:3px }
+ button,#print { padding:10px; font-size:13px; gap:6px }
+ #print span { display:none }
+ .intro { display:grid; gap:0; padding:22px 0 26px }
+ .copy { display:contents }
+ .kicker { font-size:10px; letter-spacing:1.4px }
+ .kicker svg { width:19px }
+ h1 { font-size:clamp(32px,10.6vw,54px); margin:7px 0 8px }
+ .lede { max-width:none }
+ .stall { width:min(72%,275px); margin:8px auto; grid-row:4 }
+ .meter { margin:3px 0 0; max-width:none }
+ .meter-label { font-size:13px }
+ .toolbar { margin:16px 0 12px }
+ h2 { font-size:clamp(21px,6vw,27px); letter-spacing:-.8px }
+ .toggle { gap:6px; font-size:12px }
+ .step { display:block; padding:17px 16px }
+ .symbol { position:absolute; width:40px; height:40px; padding:8px; top:16px; left:15px }
+ h3 { display:flex; align-items:center; margin:0 33px 0 50px; font-size:18px; min-height:40px; line-height:1.2 }
+ .tick { position:absolute; right:16px; top:24px; width:25px; height:25px; border-radius:7px }
+ .step p { font-size:15px; margin:12px 0 9px }
+ .source { display:grid }
+}
+@media screen and (max-width:370px) {
+ #reset span { display:none }
+ .toggle { font-size:11px }
+ .step { padding-inline:12px }
+ h3 { font-size:16px }
+}
+@media(forced-colors:active) {
+ input,#hide { appearance:auto }
+ #hide::before,.tick:checked::before { display:none }
+}
+@page { size:A4; margin:10mm }
+@media print {
+ * { print-color-adjust:exact }
+ body,.hero,header { background:white; font-size:10pt }
+ .wrap { width:auto }
+ .stall,.actions,.toggle,.kicker,.symbol,.track,#finish,.external { display:none }
+ nav { min-height:0 }
+ .brand { font-size:14pt }
+ .intro,.copy { display:block; padding:0 }
+ h1 { font-size:24pt; margin:4pt 0 }
+ .lede,.meter-label,.step p { font-size:10pt; max-width:none; margin:3pt 0 }
+ .meter,.toolbar { margin:6pt 0 }
+ h2,footer h2 { font-size:15pt; margin:0 }
+ ol { gap:4pt }
+ .step,.step[hidden] { display:grid; grid-template-columns:1fr 30px; padding:4pt 8pt; border-radius:6pt; break-inside:avoid }
+ h3 { font-size:12pt }
+ .step a,.source a { font-size:8pt }
+ .step a { display:block }
+ .step a::after { content:" (" attr(href) ")"; font-weight:400; overflow-wrap:anywhere }
+ footer.wrap { padding:8pt 0 0; font-size:9pt }
+ .source { padding:2pt 0 }
+ footer p { margin-top:4pt }
+}
+</style>
+</head>
+<body>
+<header>
+ <nav class="wrap" aria-label="Checklist actions">
+  <div class="brand">
+   <svg viewBox="0 0 42 42" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+    <rect x="6" y="14" width="30" height="23" rx="2" fill="#fff6da"/>
+    <path d="M6 5H36L40 16A4.75 5 0 0 1 30.5 16A4.75 5 0 0 1 21 16A4.75 5 0 0 1 11.5 16A4.75 5 0 0 1 2 16Z" fill="#ff876e"/>
+    <path d="M11.5 16L14 5H21V16A4.75 5 0 0 1 11.5 16ZM30.5 16L28 5H36L40 16A4.75 5 0 0 1 30.5 16Z" fill="#ffda76"/>
+    <path fill="currentColor" d="M12 37V26H19V37Z"/><path d="M24 26H30V31H24Z" fill="#a7d4be"/>
+   </svg>
+   StallStart
+  </div>
+  <div class="actions">
+   <button type="button" id="reset" aria-label="Reset checklist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4v6h6M4 10a8.5 8.5 0 1 1 .7 6"/></svg><span>Reset</span></button>
+   <button type="button" id="print" aria-label="Print checklist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3H18V8M6 17H3V8H21V17H18M6 14H18V21H6ZM17 11H18"/></svg><span>Print checklist</span></button>
+  </div>
+ </nav>
+</header>
+<main>
+ <section class="hero" aria-labelledby="title">
+  <div class="wrap intro">
+   <div class="copy">
+    <div class="kicker">
+     <svg viewBox="0 0 32 28" aria-hidden="true"><path d="M3 21 2 16 1 12 7 9 10 5 13 6 16 2 21 3 20 7 23 9 25 1 27 8 31 15 28 21 24 24 20 23 18 20 17 21 15 17 10 18 6 21ZM22 25 26 25 24 28Z"/></svg>
+     Australian micro-business guide
+    </div>
+    <h1 id="title">Startup Checklist</h1>
+    <p class="lede">Six steps to start your own flower stall at an Australian market.</p>
+    <div class="meter">
+     <div class="meter-label" role="status"><span id="count">0 of 6 steps complete</span><span id="percent">0%</span></div>
+     <div class="track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+   </div>
+   <svg class="stall" viewBox="0 0 450 284" aria-hidden="true" fill="#fff9eb" stroke="#193f35" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+ <defs>
+  <g id="daisy" stroke-width="1.65">
+   <path fill="currentColor" d="M-3-6C-5-15 5-15 3-6 10-13 15-3 7-2 17 1 11 10 5 5 9 14-3 16-2 7-7 15-15 6-7 2-17 2-13-9-5-5Z"/>
+   <circle r="3.8" fill="#ffc044"/>
+  </g>
+  <g id="tulip" stroke-width="1.9">
+   <path d="M0 5V29M0 22Q-13 18-13 9Q-3 10 0 22M0 26Q2 15 12 13Q11 23 0 26" fill="#649560"/>
+   <path d="M-9-9L-3-5 0-11 4-5 9-9Q10 6 0 6T-9-9Z" fill="currentColor"/>
+  </g>
+  <g id="sprig" fill="#65995d" stroke-width="1.7">
+   <path d="M0 0Q2-26-3-45M0-10Q-14-14-14-25Q-3-23 0-10M0-15Q6-29 14-28Q13-18 0-15M0-26Q-11-26-14-38Q-3-37 0-26M-2-34Q-1-44 9-47Q10-37-2-34M-3-43Q-13-48-10-57Q-2-53-3-43"/>
+  </g>
+  <g id="bunch">
+   <use href="#sprig" transform="translate(-4 4) rotate(-35) scale(.83)"/>
+   <use href="#sprig" transform="translate(5 4) rotate(36) scale(.82)"/>
+   <path d="M0 3L-17-31M0 2L6-41M0 2L20-23"/>
+   <use href="#daisy" transform="translate(-15 -31) rotate(-25) scale(.9)"/>
+   <use href="#daisy" transform="translate(6 -39) rotate(10)"/>
+   <use href="#daisy" transform="translate(19 -22) rotate(29) scale(.86)"/>
+   <use href="#daisy" transform="translate(-3 -17) scale(.95)"/>
+  </g>
+  <g id="pail">
+   <path fill="currentColor" d="M-19 0H19L14 29H-14Z"/>
+   <rect x="-21" y="-2" width="42" height="6" rx="3" fill="currentColor"/>
+   <path d="M-14 9Q0 23 14 9" fill="none" stroke-width="1.6"/>
+  </g>
+  <path id="star" fill="#ffcf55" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10Z" stroke-width="1.8"/>
+ </defs>
+ <ellipse cx="226" cy="264" rx="202" ry="9" fill="#d9e4c0" stroke="none"/>
+ <g stroke="#efae31" stroke-width="3.2">
+  <circle cx="91" cy="90" r="43" fill="#ffd365" stroke="none"/>
+  <path d="M91 33V22M65 40L59 29M44 55L34 48M35 79L20 76M36 101L27 104M115 40L120 29"/>
+ </g>
+ <g stroke-width="1.8">
+  <path d="M16 124Q20 111 35 113C38 90 71 89 76 110Q90 104 99 124Z" fill="white"/>
+  <path d="M325 79Q327 65 346 66C348 36 389 38 393 64Q409 61 415 79Z" fill="white"/>
+  <path d="M292 25Q298 25 302 31Q305 25 314 24M322 14Q329 14 331 19Q334 14 340 14" fill="none"/>
+ </g>
+ <use href="#star" x="389" y="113"/>
+ <use href="#star" x="42" y="161"/>
+ <use href="#star" transform="translate(416 133) scale(.58)"/>
+ <path d="M22 262H421M7 262H13M428 262H437" fill="none"/>
+ <path d="M102 82H112V206H102ZM329 82H339V206H329Z" fill="#db9e63"/>
+ <path d="M103 97H338V124L103 120Z" stroke="none" fill="#193f35" opacity=".14"/>
+ <g stroke-width="2.6" fill="#ff866a">
+  <path d="M78 93L111 43Q113 39 119 39H325Q331 39 333 43L366 93V102a16 16 0 0 1-32 0 16 16 0 0 1-32 0 16 16 0 0 1-32 0 16 16 0 0 1-32 0 16 16 0 0 1-32 0 16 16 0 0 1-32 0 16 16 0 0 1-32 0 16 16 0 0 1-32 0 16 16 0 0 1-32 0Z"/>
+  <path fill="#fff8de" d="M110 93L137 39H161L142 93V102a16 16 0 0 1-32 0ZM174 93L185 39H210L206 93V102a16 16 0 0 1-32 0ZM238 93L234 39H259L270 93V102a16 16 0 0 1-32 0ZM302 93L283 39H307L334 93V102a16 16 0 0 1-32 0Z"/>
+  <path d="M78 93H366"/>
+ </g>
+ <path fill="#eab47b" d="M99 192H344V261H99Z"/>
+ <path d="M100 214H343M100 237H343M119 192V261M324 192V261" stroke-width="1.9"/>
+ <path d="M100 198H343V205H100Z" fill="#a2623f" stroke="none"/>
+ <rect x="140" y="211" rx="5" width="162" height="38" fill="#265842"/>
+ <text x="222" y="237" fill="#fff8df" stroke="none" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="22" letter-spacing="2">FLOWERS</text>
+ <g transform="translate(139 164)">
+  <use href="#bunch" color="#fffdf3"/>
+  <use href="#pail" color="#9bbfa3"/>
+ </g>
+ <g transform="translate(197 164)">
+  <use href="#tulip" color="#ef664f" transform="translate(-18 -24) rotate(-24)"/>
+  <use href="#tulip" color="#ffacaa" transform="translate(-4 -34) rotate(-5)"/>
+  <use href="#tulip" color="#ee624d" transform="translate(15 -28) rotate(19)"/>
+  <use href="#tulip" color="#ff9c8e" transform="translate(0 -16)"/>
+  <use href="#pail" color="#ffcd62"/>
+ </g>
+ <g transform="translate(253 164)">
+  <use href="#bunch" color="#ffce50" transform="scale(.91)"/>
+  <use href="#pail" color="#fff1d7"/>
+ </g>
+ <g transform="translate(308 164)">
+  <use href="#sprig" transform="rotate(35) scale(.93)"/>
+  <use href="#sprig" transform="rotate(-15) scale(.74)"/>
+  <use href="#tulip" color="#ff967f" transform="translate(-20 -24) rotate(-20)"/>
+  <use href="#daisy" color="#ff9584" transform="translate(5 -28) scale(1.15)"/>
+  <use href="#daisy" color="#fff9ea" transform="translate(-6 -12) scale(.86)"/>
+  <use href="#pail" color="#82ad98"/>
+ </g>
+ <rect x="87" y="189" width="266" height="11" rx="3" fill="#ffd59a"/>
+ <g transform="translate(75 222)">
+  <use href="#sprig" transform="rotate(-38) scale(1.04)"/>
+  <use href="#sprig" transform="rotate(22) scale(1.12)"/>
+  <path d="M0 6L-17-43M1 3L4-62M0 6L27-32"/>
+  <use href="#daisy" color="#ffce50" transform="translate(-17 -43) rotate(-25)"/>
+  <use href="#daisy" color="#ff997f" transform="translate(4 -58) scale(1.16)"/>
+  <use href="#daisy" color="#fffaf1" transform="translate(24 -32)"/>
+  <use href="#bunch" color="#fff8dc" transform="translate(0 3) scale(.75)"/>
+  <use href="#pail" color="#e58d63" transform="scale(1.38)"/>
+ </g>
+ <path d="M361 192H377L394 261H383L379 248H358Z" fill="#bf8253"/>
+ <path d="M337 191H380L365 263H356L358 253H318L316 263H307L323 191Z" fill="#ffd098"/>
+ <path d="M330 199H370L360 245H320Z" fill="#254b38"/>
+ <use href="#daisy" color="#ff9982" transform="translate(345 221) skewX(-12) scale(1.18)"/>
+ <path d="M394 257Q391 233 401 231Q407 231 401 246Q413 229 418 237Q421 243 407 251Q425 246 420 254Q417 259 394 257ZM49 261Q29 261 29 251Q30 246 40 252Q34 241 40 240Q46 238 49 261Z" fill="#82a965" stroke-width="2"/>
+</svg>
+
+  </div>
+ </section>
+ <section class="wrap" aria-labelledby="list-title">
+  <div class="toolbar">
+   <h2 id="list-title">Your checklist</h2>
+   <label class="toggle"><input type="checkbox" role="switch" id="hide" autocomplete="off">Hide completed</label>
+  </div>
+  <ol role="list">
+   <li class="step" id="structure">
+    <svg class="symbol" viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="3" width="10" height="8" rx="2"/><path d="M16 11V16M7 21V16H25V21"/><rect x="2" y="21" width="10" height="8" rx="2"/><rect x="20" y="21" width="10" height="8" rx="2"/></svg>
+    <div>
+     <h3><label for="done-structure">1. Choose a business structure</label></h3>
+     <p>Decide who will own and run the stall, then compare the structures that fit your plans.</p>
+     <a href="https://business.gov.au/planning/business-structures-and-types/business-structures" target="_blank" rel="noopener noreferrer">Compare business structures<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M7 6H18V17"/></svg></a>
+    </div>
+    <input class="tick" id="done-structure" type="checkbox" autocomplete="off">
+   </li>
+   <li class="step" id="registration">
+    <svg class="symbol" viewBox="0 0 32 32" aria-hidden="true"><path d="M23 10V5H5V28H23V23M10 11H17M10 16H14M10 21H12M16 23L17 18L26 9Q29 7 30 12L21 22ZM24 12L27 15"/></svg>
+    <div>
+     <h3><label for="done-registration">2. Register your business</label></h3>
+     <p>Check whether you need an Australian business number (ABN) and whether to register your stall name.</p>
+     <a href="https://business.gov.au/registrations/work-out-your-business-registrations" target="_blank" rel="noopener noreferrer">Check business registrations<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M7 6H18V17"/></svg></a>
+    </div>
+    <input class="tick" id="done-registration" type="checkbox" autocomplete="off">
+   </li>
+   <li class="step" id="tax">
+    <svg class="symbol" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="2" width="22" height="28" rx="3"/><path d="M10 7H22V12H10ZM10 17H11M16 17H17M22 17V25M10 21H11M16 21H17M10 25H11M16 25H17"/></svg>
+    <div>
+     <h3><label for="done-tax">3. Check your tax obligations</label></h3>
+     <p>Estimate your flower sales and check whether you need to register for goods and services tax (GST).</p>
+     <a href="https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes" target="_blank" rel="noopener noreferrer">ATO guide to GST<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M7 6H18V17"/></svg></a>
+    </div>
+    <input class="tick" id="done-tax" type="checkbox" autocomplete="off">
+   </li>
+   <li class="step" id="insurance">
+    <svg class="symbol" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2Q21 6 28 7C28 21 25 25 16 30C7 25 4 21 4 7Q11 6 16 2ZM10 15L15 20L22 12"/></svg>
+    <div>
+     <h3><label for="done-insurance">4. Check your insurance needs</label></h3>
+     <p>Ask the market organiser what cover you need and whether to bring proof of insurance.</p>
+     <a href="https://business.gov.au/planning/business-structures-and-types/set-up-a-market-stall" target="_blank" rel="noopener noreferrer">Market stall guide<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M7 6H18V17"/></svg></a>
+    </div>
+    <input class="tick" id="done-insurance" type="checkbox" autocomplete="off">
+   </li>
+   <li class="step" id="licensing">
+    <svg class="symbol" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="6" width="28" height="21" rx="3"/><circle cx="11" cy="14" r="3"/><path d="M6 22C6 17 16 17 16 22M20 13H26M20 18H24"/></svg>
+    <div>
+     <h3><label for="done-licensing">5. Check licences and permits</label></h3>
+     <p>Check which licences or permits apply to selling cut flowers at your chosen market.</p>
+     <a href="https://business.gov.au/registrations/register-licences-and-permits" target="_blank" rel="noopener noreferrer">Find licences and permits<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M7 6H18V17"/></svg></a>
+    </div>
+    <input class="tick" id="done-licensing" type="checkbox" autocomplete="off">
+   </li>
+   <li class="step" id="banking">
+    <svg class="symbol" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 11L16 3L30 11ZM3 29H29M5 25H27M7 15V25M13 15V25M19 15V25M25 15V25"/></svg>
+    <div>
+     <h3><label for="done-banking">6. Set up your banking</label></h3>
+     <p>Ask your bank which account suits your stall. Decide where to deposit takings and how to pay suppliers.</p>
+     <a href="https://business.gov.au/guide/starting" target="_blank" rel="noopener noreferrer">Guide to starting a business<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M7 6H18V17"/></svg></a>
+    </div>
+    <input class="tick" id="done-banking" type="checkbox" autocomplete="off">
+   </li>
+  </ol>
+  <p id="finish" hidden>All six steps are complete. Turn off “Hide completed” to review them.</p>
+ </section>
+</main>
+<footer class="wrap">
+ <h2>Official sources</h2>
+ <div class="source" data-source="business_gov_au_new"><a href="https://business.gov.au/planning/new-businesses" target="_blank" rel="noopener noreferrer">business.gov.au<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M7 6H18V17"/></svg></a></div>
+ <div class="source" data-source="asic_start"><strong>ASIC</strong> <span>source unavailable (HTTP 404)</span></div>
+ <div class="source" data-source="ato_business"><a href="https://www.ato.gov.au/business/" target="_blank" rel="noopener noreferrer">Australian Taxation Office<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M7 6H18V17"/></svg></a></div>
+ <div class="source" data-source="fairwork_new"><strong>Fair Work Ombudsman</strong> <span>source unavailable (HTTP 404)</span></div>
+ <p>These prompts are for planning your stall. Check current requirements with the relevant agency, your market organiser and your bank.</p>
+</footer>
+<script>
+const boxes = [...document.querySelectorAll('.tick')];
+const segments = document.querySelectorAll('.track i');
+const hide = document.querySelector('#hide');
+const reset = document.querySelector('#reset');
+const key = 'stallstart.flowers.v1';
+function update() {
+  const done = boxes.filter(box => box.checked).length;
+  document.querySelector('#count').textContent = done + ' of ' + boxes.length + ' steps complete';
+  document.querySelector('#percent').textContent = Math.round(done / boxes.length * 100) + '%';
+  segments.forEach((segment,i) => segment.classList.toggle('filled',i < done));
+  boxes.forEach(box => box.closest('li').hidden = hide.checked && box.checked);
+  document.querySelector('#finish').hidden = !(hide.checked && done === boxes.length);
+}
+try {
+  const saved = JSON.parse(localStorage.getItem(key));
+  if (Array.isArray(saved)) boxes.forEach(box => box.checked = saved.includes(box.id));
+} catch {}
+boxes.forEach((box,index) => box.addEventListener('change',() => {
+  try { localStorage.setItem(key, JSON.stringify(boxes.filter(b => b.checked).map(b => b.id))); } catch {}
+  update();
+  if (hide.checked && box.checked) {
+    const next = boxes.slice(index + 1).find(b => !b.checked) || boxes.find(b => !b.checked);
+    (next || hide).focus();
+  }
+}));
+hide.addEventListener('change', update);
+reset.addEventListener('click', () => {
+  if (boxes.some(b => b.checked) && !confirm('Clear all ticks from your checklist?')) return;
+  boxes.forEach(b => b.checked = false);
+  hide.checked = false;
+  try { localStorage.removeItem(key); } catch {}
+  update();
+});
+document.querySelector('#print').addEventListener('click', () => window.print());
+update();
+</script>
+</body>
+</html>
